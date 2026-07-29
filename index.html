@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday, My Love ❤️</title>
+  <meta name="description" content="A romantic birthday celebration website for my love.">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ==========================================================================
+       PRELOADER ANIMATION
+       ========================================================================== -->
+  <div id="preloader">
+    <div class="heart-loader"></div>
+    <div class="preloader-text">Loading love for you...</div>
+  </div>
+
+  <!-- ==========================================================================
+       BACKGROUND ANIMATED CANVAS (FLOATING HEARTS & SPARKLES)
+       ========================================================================== -->
+  <canvas id="bgCanvas"></canvas>
+
+  <!-- ==========================================================================
+       CONFETTI CANVAS (TRIGGERED ON SURPRISE CLICK)
+       ========================================================================== -->
+  <canvas id="confettiCanvas"></canvas>
+
+  <!-- ==========================================================================
+       1. HERO SECTION
+       ========================================================================== -->
+  <section class="hero" id="hero">
+    <div class="glass-card hero-card">
+      <span class="hero-badge">✨ Happy Birthday Lovee ✨</span>
+
+      <!-- EDIT THIS TITLE IF YOU WANT TO CHANGE HER NAME/NICKNAME -->
+      <h1 class="hero-title">Happy Birthday, My Love ❤️</h1>
+
+      <!-- EDIT THIS HERO MESSAGE -->
+      <p class="hero-message">
+        Today is all about celebrating you—the most beautiful, kind, and amazing person who brings endless joy into my
+        life. Every single moment with you is a precious gift.
+      </p>
+
+      <a href="#countdown" class="scroll-btn">
+        Explore Our Love Story <span class="arrow-icon">↓</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       2. BIRTHDAY COUNTDOWN SECTION
+       ========================================================================== -->
+  <section class="countdown-section" id="countdown">
+    <div class="container">
+      <h2 class="section-title">Countdown to Your Special Day 🎂</h2>
+      <p class="section-subtitle">Counting every second until we celebrate another year of magic together!</p>
+
+      <div class="countdown-grid">
+        <div class="countdown-box">
+          <div class="countdown-number" id="countdown-days">00</div>
+          <div class="countdown-label">Days</div>
+        </div>
+        <div class="countdown-box">
+          <div class="countdown-number" id="countdown-hours">00</div>
+          <div class="countdown-label">Hours</div>
+        </div>
+        <div class="countdown-box">
+          <div class="countdown-number" id="countdown-minutes">00</div>
+          <div class="countdown-label">Minutes</div>
+        </div>
+        <div class="countdown-box">
+          <div class="countdown-number" id="countdown-seconds">00</div>
+          <div class="countdown-label">Seconds</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       3. OUR MEMORIES (PHOTO GALLERY)
+       ========================================================================== -->
+  <section class="container" id="memories">
+    <h2 class="section-title">Our Memories Together 📸</h2>
+    <p class="section-subtitle">A collection of moments that mean the world to me.</p>
+
+    <div class="gallery-grid">
+      <!-- REPLACE IMAGE 1 HERE -->
+      <div class="gallery-card" data-caption="mwaapssss💕">
+        <img src="images/dunkin.jpg" alt="dunkin">
+        <div class="gallery-overlay">
+          <div class="gallery-caption">mwaapssss💕</div>
+        </div>
+      </div>
+
+      <!-- REPLACE IMAGE 2 HERE -->
+      <div class="gallery-card" data-caption="mwaapssss💕">
+        <img src="images/resort.jpg" alt="resort">
+        <div class="gallery-overlay">
+          <div class="gallery-caption">mwaapssss💕</div>
+        </div>
+      </div>
+
+      <!-- REPLACE IMAGE 3 HERE -->
+      <div class="gallery-card" data-caption="mwaapssss💕">
+        <img src="images/popeye.jpg" alt="popeye">
+        <div class="gallery-overlay">
+          <div class="gallery-caption">mwaapssss💕</div>
+        </div>
+      </div>
+
+      <!-- REPLACE IMAGE 4 HERE -->
+      <div class="gallery-card" data-caption="mwaapssss💕">
+        <img src="images/booth.jpg" alt="booth">
+        <div class="gallery-overlay">
+          <div class="gallery-caption">mwaapssss💕</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIGHTBOX MODAL -->
+  <div class="lightbox-overlay" id="lightboxModal">
+    <div class="lightbox-container">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close Lightbox">&times;</button>
+      <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous Image">&#10094;</button>
+      <img src="" alt="Full Screen View" class="lightbox-img" id="lightboxImg">
+      <div class="lightbox-caption-text" id="lightboxCaption"></div>
+      <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next Image">&#10095;</button>
+    </div>
+  </div>
+
+
+
+  <!-- ==========================================================================
+       6. RELATIONSHIP TIMELINE
+       ========================================================================== -->
+  <section class="container" id="timeline">
+    <h2 class="section-title">Our Journey Together ⌛</h2>
+    <p class="section-subtitle">Milestones that marked the beginning of our forever.</p>
+
+    <div class="timeline">
+      <!-- MILESTONE 1 -->
+      <div class="timeline-item left">
+        <div class="timeline-dot"></div>
+        <div class="glass-card timeline-card">
+          <!-- EDIT DATE HERE -->
+          <span class="timeline-date">Around August 2024</span>
+          <!-- EDIT MILESTONE TITLE HERE -->
+          <h3 class="timeline-title">Nag start nako mag papansin 🌸</h3>
+          <!-- EDIT MILESTONE DESCRIPTION HERE -->
+          <p class="timeline-desc">Dito ako nambobola sayo hanggang sa mag kadevelopan na hehe.</p>
+        </div>
+      </div>
+
+      <!-- MILESTONE 2 -->
+      <div class="timeline-item right">
+        <div class="timeline-dot"></div>
+        <div class="glass-card timeline-card">
+          <span class="timeline-date">December 17, 2024</span>
+          <h3 class="timeline-title">Naging Official na💍</h3>
+          <p class="timeline-desc">Eto naman wala ng ligawan na nangyare tayo agad agad haha.</p>
+        </div>
+      </div>
+
+      <!-- MILESTONE 3 -->
+      <div class="timeline-item left">
+        <div class="timeline-dot"></div>
+        <div class="glass-card timeline-card">
+          <span class="timeline-date">December 17, 2025</span>
+          <h3 class="timeline-title">1st Anniversary</h3>
+          <p class="timeline-desc">dahil nag mamahalan tayo sobra sobra hehe.</p>
+        </div>
+      </div>
+
+      <!-- MILESTONE 4 -->
+      <div class="timeline-item right">
+        <div class="timeline-dot"></div>
+        <div class="glass-card timeline-card">
+          <span class="timeline-date">June 12, 2026</span>
+          <h3 class="timeline-title">First meet</h3>
+          <p class="timeline-desc">Kinabahan talaga ako nung una haha pero buti nalang din at nilapitan moko pag hindi
+            mahihiya
+            ako nian haha
+          </p>
+        </div>
+      </div>
+
+      <!-- MILESTONE 5 -->
+      <div class="timeline-item left">
+        <div class="timeline-dot"></div>
+        <div class="glass-card timeline-card">
+          <span class="timeline-date">Today August 2, 2026</span>
+          <h3 class="timeline-title">Your Birthday! 🎂</h3>
+          <p class="timeline-desc">Happy birthday mommyy lovelove kita always hehe.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       7. SURPRISE SECTION
+       ========================================================================== -->
+  <section class="surprise-section" id="surprise">
+    <div class="container">
+      <h2 class="section-title">My Birthday Surprise 🎁</h2>
+      <p class="section-subtitle">Click mo yung button sa baba para mabuksan yung surprise mo.</p>
+
+      <button class="surprise-btn" id="surpriseBtn">Open Your Surprise 🎁</button>
+    </div>
+  </section>
+
+  <!-- SURPRISE POPUP MODAL -->
+  <div class="modal-overlay" id="surpriseModal">
+    <div class="modal-card">
+      <div class="modal-icon">🎉🎂💖</div>
+      <!-- EDIT SURPRISE POPUP TITLE -->
+      <h2 class="modal-title">Surprise, My Lovee</h2>
+      <!-- EDIT SURPRISE POPUP MESSAGE -->
+      <p class="modal-text">
+        Happy birthday mommyyy, I just want to say thank you for everything you done for me, and pag pasensiyahan mo na
+        kung ito lang
+        ang maibibigay ko for now dibale hayaan mo pag pumaldo nako sa buhay maibibigay ko rin lahat ng gusto mo, and
+        gusto ko rin sana
+        bigyan ka ng letter sa bday mo pero kukulangin ung budget ko kaya yung gift ko sayo is nag order nalang ako at
+        deretso na jan sa bahay
+        nio at yun nga nauna na jan and sana magustuhan mo yan lalo na yung stitch na pang hot compress
+        para maano yung puson mo pag nasakit pag pasensiyahan mo na kung ayan lang
+        muna sa ngayon at wala ako iba na maisip, ang gusto ko kasi ung magagamit mo tsaka yang isa na
+        pang timpla mo ng kape hehehe, and so yung letter nga alam ko namn na gusto mo ng
+        nakakatanggap din ng ganun
+        yaan mo soon meron yan heheh kaya eto lang muna ang nagawa ko now virtual para rin namn magamit ko skills ko
+        wahaha, basta
+        lagi mo tatandaan na mahal na mahal kita, and mag iingat ka palagi at wag mag papaka stress ha
+        nandito lang me always at kung d ako marunong mag response minsan pag pasensiyahan mo na
+        at kahinaan ko yun pero lagi mong tatandaan na nakikinig lang ako and pinaparamdam ko namn ung
+        umaapaw ko na pag mamahal sayo hehe, happyy birthday mommyyykkoo iloooveeeyouuuu palagi mwaapssss💕
+      </p>
+      <button class="modal-close-btn" id="modalCloseBtn">Close with Love 💕</button>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       8. FLOATING MUSIC PLAYER
+       ========================================================================== -->
+  <!-- REPLACE MP3 FILE IN music/song.mp3 TO CHANGE MUSIC -->
+  <audio id="bgMusic" src="music/wave2earth.mp3" loop></audio>
+
+  <div class="music-widget" id="musicWidget">
+    <div class="music-disc">🎵</div>
+    <div class="music-info">
+      <span class="music-title">Our Favorite Song</span>
+      <span class="music-status" id="musicStatus">Click to play</span>
+    </div>
+    <button class="music-btn" id="musicToggle" aria-label="Play or Pause Music">▶</button>
+  </div>
+
+  <!-- ==========================================================================
+       9. FOOTER
+       ========================================================================== -->
+  <footer>
+    <div class="footer-quote">"You are my today and all of my tomorrows."</div>
+    <!-- EDIT YOUR NAME HERE -->
+    <div class="footer-credit">Gawa ko ito na iyong asawa hehe</div>
+  </footer>
+
+  <!-- JAVASCRIPT LOGIC -->
+  <script src="script.js"></script>
+</body>
+
+</html>
